@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>学 macOS · 支持</title>
+<style>
+  :root{ --ink:#1d1d1f; --mut:#6e6e73; --line:#e5e5e7; --accent:#0071e3; --bg:#f5f5f7; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+       line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:56px 22px 80px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin-bottom:30px}
+  .logo{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#0071e3,#34c759)}
+  h1{font-size:30px;letter-spacing:-.02em;margin:0 0 6px}
+  .sub{color:var(--mut);font-size:15px;margin-bottom:28px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px;margin-bottom:16px}
+  h2{font-size:18px;margin:0 0 4px}
+  p{margin:8px 0}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .mailbtn{display:inline-block;margin-top:10px;background:var(--accent);color:#fff;font-weight:600;
+           padding:11px 22px;border-radius:11px}
+  .mailbtn:hover{text-decoration:none;opacity:.9}
+  .faq h3{font-size:15px;margin:16px 0 2px}
+  .faq p{color:var(--mut);margin:2px 0 0}
+  footer{color:var(--mut);font-size:13px;text-align:center;margin-top:30px}
+  @media(prefers-color-scheme:dark){
+    :root{--ink:#f5f5f7;--mut:#98989d;--line:#3a3a3c;--bg:#1c1c1e;--accent:#0a84ff}
+    .card{background:#2c2c2e}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><span class="logo"></span> 学 macOS</div>
+    <h1>支持与反馈</h1>
+    <div class="sub">帮你掌握 Mac 的快捷键、手势与系统操作。遇到问题或有建议，欢迎来信。</div>
+
+    <div class="card">
+      <h2>联系我们</h2>
+      <p>有任何问题、bug 反馈或功能建议，请发邮件给我们，我们会尽快回复：</p>
+      <a class="mailbtn" href="mailto:marlett_gramby433@mail.com">发邮件：marlett_gramby433@mail.com</a>
+    </div>
+
+    <div class="card faq">
+      <h2>常见问题</h2>
+      <h3>进度保存在哪里？会丢吗？</h3>
+      <p>所有进度、收藏、打卡都保存在你本机，关闭 app 也不会丢；本应用不联网、不收集任何数据。</p>
+      <h3>怎么切换深色 / 浅色？</h3>
+      <p>左下角「设置」里可选「跟随系统 / 浅色 / 深色」。</p>
+      <h3>怎么重置进度？</h3>
+      <p>左下角「设置 → 重置训练进度」（收藏会保留）。</p>
+      <h3>快捷键准确吗？</h3>
+      <p>全部依据 Apple 官方《Mac 键盘快捷键》整理。如发现错漏，欢迎来信指正。</p>
+    </div>
+
+    <footer>学 macOS</footer>
+  </div>
+</body>
+</html>
